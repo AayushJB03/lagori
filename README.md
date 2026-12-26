@@ -50,3 +50,7 @@ Three.js draws, Rapier does the physics, Vite builds. Sound and music are synthe
 | `src/world.js` | The lane, characters, particles |
 | `src/audio.js` | Sound effects and the dhol loop |
 | `src/main.js` | Input, camera, slow motion, menus |
+
+## License
+
+[MIT](LICENSE)
