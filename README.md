@@ -2,6 +2,8 @@
 
 The Indian street game of seven stones, in the browser. Smash the stack, rebuild it, don't get hit.
 
+**[Play it now](https://lagori-kappa.vercel.app/)** on your phone or laptop. Nothing to install.
+
 ![The ball bursting the stack of seven stones in a sunlit lane](docs/smash.jpg)
 
 | Dodge the throw | Finish the stack |
