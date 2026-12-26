@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e8824f">
+  <title>Lagori: smash the stack, rebuild it, don't get hit</title>
+  <meta name="description" content="The Indian street game of seven stones, in your browser. Smash the stack, rebuild it, and dodge the ball.">
+  <meta property="og:title" content="Lagori">
+  <meta property="og:description" content="Smash the stack. Rebuild it. Don't get hit. The Indian street game of seven stones, playable in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/icon.svg">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <canvas id="c" aria-label="Lagori game"></canvas>
+
+  <div id="hud" hidden>
+    <div class="bar">
+      <div class="stat"><b id="score">0</b><span id="round">Round 1</span></div>
+      <div class="pips" id="pips"></div>
+      <button id="pauseBtn" type="button" aria-label="Pause">II</button>
+    </div>
+    <div id="tower" aria-hidden="true"></div>
+    <div id="big" role="status"></div>
+    <div id="hint"></div>
+    <div id="arrow" aria-hidden="true" hidden></div>
+    <div id="stick" aria-hidden="true" hidden><i></i></div>
+  </div>
+  <div id="floats" aria-hidden="true"></div>
+
+  <dialog id="title" open>
+    <h1>Lagori</h1>
+    <p>Smash the stack. Rebuild it. Don't get hit.</p>
+    <button class="go" id="play" type="button" disabled>Loading…</button>
+    <p class="small" id="best"></p>
+  </dialog>
+  <dialog id="paused">
+    <h2>Paused</h2>
+    <button class="go" id="resume" type="button">Resume</button>
+    <button class="alt" id="mute" type="button" aria-pressed="false">Sound: on</button>
+    <button class="alt" id="restart" type="button">Restart match</button>
+  </dialog>
+  <dialog id="over">
+    <h2 id="overHead">All out!</h2>
+    <p class="score" id="overScore"></p>
+    <p class="small" id="overInfo"></p>
+    <button class="go" id="again" type="button">Play again</button>
+    <button class="alt" id="share" type="button">Share score</button>
+  </dialog>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
