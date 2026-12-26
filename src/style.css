@@ -31,7 +31,7 @@ canvas { display: block; touch-action: none; user-select: none; -webkit-user-sel
 @keyframes pop { from { transform: scale(.4); } }
 @keyframes rise { from { transform: translate(-50%, 0) scale(.6); } 20% { transform: translate(-50%, -14px) scale(1.1); } to { transform: translate(-50%, -60px); opacity: 0; } }
 
-dialog { border: 0; margin: auto auto max(7vh, 20px); padding: 22px 26px 24px; width: min(88vw, 380px); box-sizing: border-box; border-radius: 26px; background: var(--cream); color: var(--ink); text-align: center; }
+dialog { border: 0; outline: 0; margin: auto auto max(7vh, 20px); padding: 22px 26px 24px; width: min(88vw, 380px); box-sizing: border-box; border-radius: 26px; background: var(--cream); color: var(--ink); text-align: center; }
 dialog::backdrop { background: #3b1a0e55; }
 #title { background: none; overflow: visible; }
 #title::backdrop { background: linear-gradient(#3b1a0e00 40%, #3b1a0ecc); }

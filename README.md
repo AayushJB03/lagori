@@ -2,6 +2,23 @@
 
 The Indian street game of seven stones, in the browser. Smash the stack, rebuild it, don't get hit.
 
+![The ball bursting the stack of seven stones in a sunlit lane](docs/smash.jpg)
+
+| Dodge the throw | Finish the stack |
+|---|---|
+| ![Carrying a stone while a red line warns of a throw](docs/dodge.jpg) | ![A player cheering behind the rebuilt stack as petals fall](docs/win.jpg) |
+
+On a phone:
+
+<p>
+  <img src="docs/phone-title.jpg" width="24%" alt="Title screen on a phone">
+  <img src="docs/phone-smash.jpg" width="24%" alt="Smashing the stack on a phone">
+  <img src="docs/phone-dodge.jpg" width="24%" alt="Dodging a throw on a phone">
+  <img src="docs/phone-win.jpg" width="24%" alt="Winning a round on a phone">
+</p>
+
+## How to play
+
 **Phone:** flick up to throw. Drag to run, lift your thumb by the stack to place a stone neatly, tap to dash.
 **Laptop:** drag the mouse up to throw. WASD or arrows to run, Space to dash, P to pause.
 

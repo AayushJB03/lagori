@@ -401,7 +401,7 @@ function drawMatch(dt, t) {
     k.root.visible = !!f && game.phase !== 'idle';
     if (!f) return;
     standKid(k, f, t);
-    if (game.phase === 'won' && k.root.position.distanceTo(camera.position) < 4) k.root.visible = false; // don't block the winning shot
+    if (game.phase === 'won' && k.root.position.distanceTo(camera.position) < Math.hypot(camera.position.x - game.anchor.x, camera.position.y, camera.position.z - game.anchor.z) + 0.5) k.root.visible = false; // don't block the winning shot
     const holds = ball.state === 'held' && ball.by === i, v = Math.hypot(f.vx, f.vz);
     const pose = game.phase === 'won' || (game.phase === 'flight' && game.hit) ? 'sulk' : dead ? 'cheer' : f.wind > 0 ? 'wind' : f.hands > 0 ? 'throw' : holds ? 'hold' : 'run';
     animateKid(k, live && !dead && game.phase !== 'won' ? v : 0, dt, pose, f.wind > 0 ? clamp(1 - f.wind / difficulty(game.round).windup, 0, 1) : 0);
